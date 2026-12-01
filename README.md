@@ -32,7 +32,7 @@ A free, self-hosted Python Telegram bot that monitors your USCIS case (`IOE...`,
 ### 1. Clone the repository & install dependencies
 
 ```bash
-git clone [https://github.com/notepadlinks/uscis-api-telegram-tracker.git](https://github.com/notepadlinks/uscis-api-telegram-tracker.git)
+git clone https://github.com/notepadlinks/uscis-api-telegram-tracker.git
 cd uscis-api-telegram-tracker
 
 python3 -m venv venv
