@@ -1,0 +1,7 @@
+.env
+uscis_state.json
+uscis_profile/
+venv/
+bot.log
+__pycache__/
+*.pyc
